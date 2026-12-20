@@ -8,7 +8,7 @@ def solve(data):
     # Even integers go through Python's exact big integers, so
     # squares far beyond 64 bits stay exact.
     for token in data.split():
-        if token[-1:] in b"02468":
+        if token[-1] in b"02468":
             value = int(token)
             total += value * value
     return total
